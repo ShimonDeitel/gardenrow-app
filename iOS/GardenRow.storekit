@@ -1,0 +1,27 @@
+{
+  "identifier": "GardenRow",
+  "nonRenewingSubscriptions": [],
+  "products": [
+    {
+      "displayPrice": "3.99",
+      "familyShareable": false,
+      "internalID": "10000001",
+      "localizations": [
+        {
+          "description": "Yield tracking per crop and year-over-year planting calendar",
+          "displayName": "GardenRow Pro",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.shimondeitel.gardenrow.pro",
+      "referenceName": "GardenRow Pro",
+      "type": "NonConsumable"
+    }
+  ],
+  "settings": {},
+  "subscriptionGroups": [],
+  "version": {
+    "major": 3,
+    "minor": 0
+  }
+}
